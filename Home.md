@@ -5,4 +5,4 @@
 2. 安装完以后运行npm install
 
 3. 然后windows下可以双击 开始.bat,会自动打开chrome浏览器
-(如果没有找到chrome浏览器，请手动打开http://localhost:8082)
+(如果没有找到chrome浏览器，请手动打开http://localhost:8082/index#/main)
